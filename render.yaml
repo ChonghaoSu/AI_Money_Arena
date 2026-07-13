@@ -1,0 +1,10 @@
+{
+  "name": "ai-money-arena",
+  "description": "AI搞钱擂台 - AI Agent赚钱比赛API服务",
+  "version": "1.0.0",
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
